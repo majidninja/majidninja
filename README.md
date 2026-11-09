@@ -28,7 +28,7 @@ I run servers and keep them running. That means DevOps, Linux, and a fair amount
 <a href="https://github.com/search?q=author%3Amajidninja+is%3Apr+is%3Amerged+-user%3Amajidninja&amp;type=pullrequests">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" width="100%" alt="16 pull requests merged into 7 other people's repositories. 96 contributions in the last year. 4 of my own public repos with 4 stars. Latest releases: rotcheck v1.2.0, whatchanged v0.1.0. Data as of 2026-11-02.">
+    <img src="assets/stats-light.svg" width="100%" alt="20 pull requests merged into 7 other people's repositories. 128 contributions in the last year. 4 of my own public repos with 8 stars. Latest releases: rotcheck v1.2.0, whatchanged v0.1.0. Data as of 2026-11-09.">
   </picture>
 </a>
 <!-- stats-card:end -->
@@ -54,10 +54,10 @@ Merged pull requests in other people's projects. This table updates itself every
 <!-- upstream:start -->
 | Project | Merged PRs | Most recent |
 | --- | --- | --- |
-| [AndreaBozzo/dataprof](https://github.com/AndreaBozzo/dataprof) | 9 | [#1184](https://github.com/AndreaBozzo/dataprof/pull/1184) test(python): leave execution_time_ms out of the arrow stream quality comparison |
-| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) | 1 | [#3663](https://github.com/CrossGL/crosstl/pull/3663) fix(opencl): number program-scope __constant bindings before kernel buffers |
-| [nikhilb2/simple_invoicing](https://github.com/nikhilb2/simple_invoicing) | 1 | [#617](https://github.com/nikhilb2/simple_invoicing/pull/617) fix(backend): sort GSTR-1 Table 13 document numbers naturally |
-| [skdas20/VaultX](https://github.com/skdas20/VaultX) | 2 | [#15](https://github.com/skdas20/VaultX/pull/15) fix(storage): create the vault and session cache owner-only |
+| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) | 2 | [#4082](https://github.com/CrossGL/crosstl/pull/4082) fix(cuda): keep restrict on storage buffers as __restrict__ |
+| [AndreaBozzo/dataprof](https://github.com/AndreaBozzo/dataprof) | 11 | [#1222](https://github.com/AndreaBozzo/dataprof/pull/1222) fix(python): csv bytes read fields past the csv module's 131,072 limit |
+| [nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) | 1 | [#617](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/617) fix(backend): sort GSTR-1 Table 13 document numbers naturally |
+| [skdas20/VaultX](https://github.com/skdas20/VaultX) | 3 | [#17](https://github.com/skdas20/VaultX/pull/17) fix(storage): tighten an existing vault directory and file to owner-only |
 | [ludo-technologies/pyscn](https://github.com/ludo-technologies/pyscn) | 1 | [#864](https://github.com/ludo-technologies/pyscn/pull/864) fix: report clone fragment complexity (#860) |
 | [ansible/receptor](https://github.com/ansible/receptor) | 1 | [#1612](https://github.com/ansible/receptor/pull/1612) fix(receptorctl): ignore leading v when comparing versions |
 | [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | 1 | [#3325](https://github.com/storytold/pdfcraft/pull/3325) Rail: scroll the panel buttons above the page navigation in short windows (#3282) |
