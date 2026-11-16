@@ -28,7 +28,7 @@ I run servers and keep them running. That means DevOps, Linux, and a fair amount
 <a href="https://github.com/search?q=author%3Amajidninja+is%3Apr+is%3Amerged+-user%3Amajidninja&amp;type=pullrequests">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" width="100%" alt="20 pull requests merged into 7 other people's repositories. 128 contributions in the last year. 4 of my own public repos with 8 stars. Latest releases: rotcheck v1.2.0, whatchanged v0.1.0. Data as of 2026-11-09.">
+    <img src="assets/stats-light.svg" width="100%" alt="21 pull requests merged into 7 other people's repositories. 215 contributions in the last year. 4 of my own public repos with 8 stars. Latest releases: rotcheck v1.3.0, whatchanged v0.2.0. Data as of 2026-11-16.">
   </picture>
 </a>
 <!-- stats-card:end -->
@@ -54,7 +54,7 @@ Merged pull requests in other people's projects. This table updates itself every
 <!-- upstream:start -->
 | Project | Merged PRs | Most recent |
 | --- | --- | --- |
-| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) | 2 | [#4082](https://github.com/CrossGL/crosstl/pull/4082) fix(cuda): keep restrict on storage buffers as __restrict__ |
+| [CrossGL/crosstl](https://github.com/CrossGL/crosstl) | 3 | [#4342](https://github.com/CrossGL/crosstl/pull/4342) fix(cuda): keep restrict on helper buffer parameters as __restrict__ |
 | [AndreaBozzo/dataprof](https://github.com/AndreaBozzo/dataprof) | 11 | [#1222](https://github.com/AndreaBozzo/dataprof/pull/1222) fix(python): csv bytes read fields past the csv module's 131,072 limit |
 | [nikhilb2/simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) | 1 | [#617](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/617) fix(backend): sort GSTR-1 Table 13 document numbers naturally |
 | [skdas20/VaultX](https://github.com/skdas20/VaultX) | 3 | [#17](https://github.com/skdas20/VaultX/pull/17) fix(storage): tighten an existing vault directory and file to owner-only |
