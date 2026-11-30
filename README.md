@@ -28,7 +28,7 @@ I run servers and keep them running. That means DevOps, Linux, and a fair amount
 <a href="https://github.com/search?q=author%3Amajidninja+is%3Apr+is%3Amerged+-user%3Amajidninja&amp;type=pullrequests">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img src="assets/stats-light.svg" width="100%" alt="24 pull requests merged into 8 other people's repositories. 268 contributions in the last year. 4 of my own public repos with 8 stars. Latest releases: rotcheck v1.3.0, whatchanged v0.2.0. Data as of 2026-11-23.">
+    <img src="assets/stats-light.svg" width="100%" alt="24 pull requests merged into 8 other people's repositories. 324 contributions in the last year. 4 of my own public repos with 8 stars. Latest releases: rotcheck v1.4.0, whatchanged v0.2.0. Data as of 2026-11-30.">
   </picture>
 </a>
 <!-- stats-card:end -->
