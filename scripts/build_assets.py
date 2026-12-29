@@ -24,7 +24,7 @@ from xml.sax.saxutils import escape
 LOGIN = os.environ.get("PROFILE_LOGIN", "majidninja")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RELEASE_REPOS = ["rotcheck", "whatchanged"]
+RELEASE_REPOS = ["marsa", "rotcheck", "whatchanged"]
 
 THEMES = {
     "dark": dict(bg="#0d1117", panel="#161b22", border="#30363d", fg="#e6edf3",
@@ -205,7 +205,7 @@ def stats(t, d):
                % (x, rw, t["panel"], t["border"]))
     out.append(text(x + 16, 84, "latest releases", t["fg"], 13))
     for k, (name, tag) in enumerate(d["releases"].items()):
-        y = 112 + k * 24
+        y = 108 + k * 21
         out.append(text(x + 16, y, escape(name), t["dim"], 14))
         out.append(text(x + rw - 16, y, escape(tag), t["accent"], 14, "b", "end"))
     out.append(text(w - 28, 38, "as of " + d["date"], t["dim"], 12, anchor="end"))

@@ -21,7 +21,7 @@
 I run servers and keep them running. That means DevOps, Linux, and a fair amount of security work, because a server that's up but owned isn't really up.
 
 - **Day to day:** deploys, CI pipelines, hardening boxes, and reading logs at hours when nobody should be reading logs.
-- **Lately:** writing small Rust tools for the problems I keep running into on Linux machines.
+- **Lately:** building [Marsa](https://github.com/majidninja/marsa), a terminal and remote-access client in Rust, and small Rust tools for the problems I keep running into on Linux machines.
 - **Ask me about:** Linux servers, CI/CD, locking down SSH, or why the thing that worked yesterday doesn't work today.
 
 <!-- stats-card:start -->
@@ -34,6 +34,17 @@ I run servers and keep them running. That means DevOps, Linux, and a fair amount
 <!-- stats-card:end -->
 
 ## Things I've built
+
+**[Marsa](https://github.com/majidninja/marsa)** &nbsp;
+[![release](https://img.shields.io/github/v/release/majidninja/marsa?style=flat&logo=github&label=release&color=3fb950)](https://github.com/majidninja/marsa/releases/latest)<br>
+One harbor for all your servers. SSH, SFTP, tunnels, RDP and VNC desktops, serial, Telnet and local shells in one fast native app for Linux, Windows and macOS, written in Rust. Post-quantum SSH out of the box, `sudo` and `su` passwords filled from the system keychain, and no paid edition.
+
+<a href="https://github.com/majidninja/marsa">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/majidninja/marsa/main/docs/images/home-light.png">
+    <img src="https://raw.githubusercontent.com/majidninja/marsa/main/docs/images/home.png" width="100%" alt="Marsa's start page: a radar of the saved servers, this computer's load and listening ports, and a card for each session">
+  </picture>
+</a>
 
 **[whatchanged](https://github.com/majidninja/whatchanged)** &nbsp;
 [![release](https://img.shields.io/github/v/release/majidninja/whatchanged?style=flat&logo=github&label=release&color=3fb950)](https://github.com/majidninja/whatchanged/releases/latest)<br>
