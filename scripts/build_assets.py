@@ -24,7 +24,7 @@ from xml.sax.saxutils import escape
 LOGIN = os.environ.get("PROFILE_LOGIN", "majidninja")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RELEASE_REPOS = ["marsa", "rotcheck", "whatchanged"]
+RELEASE_REPOS = ["wharfterm", "rotcheck", "whatchanged"]
 
 THEMES = {
     "dark": dict(bg="#0d1117", panel="#161b22", border="#30363d", fg="#e6edf3",
